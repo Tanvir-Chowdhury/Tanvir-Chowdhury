@@ -22,6 +22,7 @@
 #### Recently
 
 <!--START_SECTION:activity-->
+- Opened PR #24310 in [vite](https://github.com/vitejs/vite) <sub>Dec 03</sub>
 - Pushed to [altri-l10](https://github.com/Tanvir-Chowdhury/altri-l10) <sub>Nov 28</sub>
 <!--END_SECTION:activity-->
 
