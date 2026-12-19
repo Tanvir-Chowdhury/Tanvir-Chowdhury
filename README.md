@@ -23,7 +23,6 @@
 
 <!--START_SECTION:activity-->
 - Opened PR #24310 in [vite](https://github.com/vitejs/vite) <sub>Dec 03</sub>
-- Pushed to [altri-l10](https://github.com/Tanvir-Chowdhury/altri-l10) <sub>Nov 28</sub>
 <!--END_SECTION:activity-->
 
 <sub>[Portfolio](https://tanvir-chowdhury.github.io/tanvir-portfolio/) · [LinkedIn](https://www.linkedin.com/in/tanvir11744/) · [X](https://x.com/tanvir_11744) · [LeetCode](https://leetcode.com/u/Your_Vir/) · [Email](mailto:tanvir.chowdhury01@northsouth.edu)</sub>
